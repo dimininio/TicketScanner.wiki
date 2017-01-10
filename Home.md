@@ -1,1 +1,17 @@
-Welcome to the TicketScanner wiki!
+# TicketScanner
+
+Це програма для пошуку залізничних білетів в Україні.
+
+### Операційні системи
+Windows 7+, OS X, Linux
+
+### Написано на
+C++(Qt), CSS
+
+### Остання версія
+1.0
+
+### Ліцензія
+MIT
+
+
